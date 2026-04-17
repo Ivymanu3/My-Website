@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Name | Profile</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: lightblue;
+            color:white;
+        }
+
+        /* NAVBAR */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            padding: 15px 40px;
+            background-color: #020617;
+        }
+
+        nav h2 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: #e2e8f0;
+            margin-left: 20px;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            color: #38bdf8;
+        }
+
+        .hero p {
+            font-size: 18px;
+        }
+
+        /* SECTIONS */
+        .section {
+            padding: 40px;
+        }
+
+        .box {
+            background-color: #1e293b;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: #38bdf8;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        /* GRID (for skills/projects) */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        /* BUTTON */
+        .btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px 15px;
+            background-color: #38bdf8;
+            color: black;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background-color: #0ea5e9;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #020617;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <nav>
+        <h2>Profile</h2>
+        <div>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Skills</a>
+            <a href="#">Contact</a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <div class="hero">
+        <h1>Ivy Oduraa Manu</h1>
+        <p>Aspiring Developer | Tech Enthusiast</p>
+    </div>
+
+    <!-- ABOUT -->
+    <div class="section">
+        <div class="box">
+            <h2>About Me</h2>
+            <p>Hello! I am Ivy Oduraa Manu. I come from Kumasi in the Ashanti Region of Ghana. I am currently a student at Wisconsin International University College,studying BSc.IT and I'm in Level 300. I am passionate about technology and love building creative digital solutions. I enjoy learning new programming skills and working on projects.</p>
+        </div>
+    </div>
+
+    <!-- SKILLS -->
+    <div class="section">
+        <h2>Skills</h2>
+        <div class="grid">
+            <div class="box">HTML</div>
+            <div class="box">CSS</div>
+            <div class="box">Java</div>
+            <div class="box">Problem Solving</div>
+        </div>
+    </div>
+
+    <!-- PROJECTS -->
+    <div class="section">
+        <h2>Projects</h2>
+        <div class="box">
+            <h3>Profile Website</h3>
+            <p>A personal Profile built with HTML and CSS.</p>
+        </div>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="section">
+        <div class="box">
+            <h2>Contact</h2>
+            <p>Email me for opportunities.</p>
+            <a href="mailto:manuivy8@email.com" class="btn">Contact Me</a>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Ivy Oduraa Manu</p>
+    </footer>
+
+</body>
+</html>
